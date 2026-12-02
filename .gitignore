@@ -1,0 +1,61 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Secretos y config local (NUNCA versionar) ---
+config/settings.json
+config/serviceAccount*.json
+*-firebase-adminsdk-*.json
+.env
+.env.*
+*.pem
+*.key
+
+# --- Datos biometricos y eventos (privacidad) ---
+dataset_rostros/*
+!dataset_rostros/.gitkeep
+*.npy
+*.npz
+temp_*.jpg
+scores.csv
+
+# --- Base de datos local (SQLite + journals) ---
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# --- Modelos ONNX (se descargan con script + verificacion de hash) ---
+models/*.onnx
+models/*.caffemodel
+
+# --- Build / empaquetado ---
+dist/
+build/
+*.spec
+*.exe
+
+# --- Respaldos y scripts de parche de un solo uso ---
+*.bak
+*.bak[0-9]*
+*.bak_*
+*.orig
+*.rej
+fix-*.ps1
+
+# --- Editor / SO ---
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
